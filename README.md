@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <title>WorldPopControlMegaPro - README & SIGNATURE</title>
 <style>
-  body{font-family:Arial; background:#F5F5F5; padding:20px;}
-  h1{text-align:center; color:#0D47A1;}
-  .readme-block{background:#E3F2FD; border-left:5px solid #1565C0; padding:20px; margin-bottom:20px; font-family:monospace; white-space:pre-line; border-radius:8px;}
-  .signature-block{background:#FFF9C4; border-left:5px solid #F9A825; padding:20px; font-family:monospace; white-space:pre-line; border-radius:8px;}
+  body{font-family:Arial; background:#F5F5F5; padding:20px; margin:0;}
+  h1{text-align:center; color:#0D47A1; margin-bottom:20px;}
+  .readme-block{background:#E3F2FD; border-left:5px solid #1565C0; padding:20px; margin-bottom:20px; font-family:monospace; white-space:pre-line; border-radius:8px; line-height:1.8;}
+  .signature-block{background:#FFF9C4; border-left:5px solid #F9A825; padding:20px; font-family:monospace; white-space:pre-line; border-radius:8px; line-height:1.8;}
 </style>
 </head>
 <body>
@@ -20,7 +20,7 @@
 Project Name : WorldPopControlMegaPro
 Version      : 1.0.0 Mega Pro
 Purpose      : Duniya me population growth ke baare me jagrukta aur data dena
-How to Run   : 1. Is file ko download karo 
+How to Run   : 1. Is file ko download karo
                2. Browser me open karo
 Main Features: Live Counter, Country Data, Solutions, Future AI Prediction
 Tech Stack   : Frontend - HTML, CSS, JS | Backend - Node.js Coming Soon
